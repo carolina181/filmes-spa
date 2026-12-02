@@ -1,0 +1,50 @@
+.pesquisa-form {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.pesquisa-input {
+  flex: 1;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.pesquisa-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.pesquisa-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.pesquisa-btn {
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0 1.5rem;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.pesquisa-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+.pesquisa-limpar {
+  background-color: var(--bg-card);
+  color: var(--text-secondary);
+  padding: 0 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.pesquisa-limpar:hover {
+  color: var(--text-primary);
+}

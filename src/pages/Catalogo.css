@@ -1,0 +1,39 @@
+.catalogo-header {
+  margin-bottom: 1.5rem;
+}
+
+.catalogo-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.catalogo-subtitulo {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.paginacao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.paginacao-btn {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.paginacao-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.paginacao-btn:not(:disabled):hover {
+  border-color: var(--accent);
+}

@@ -1,0 +1,93 @@
+.btn-voltar {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.detalhes-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2.5rem;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.detalhes-poster {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.detalhes-titulo {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.detalhes-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.detalhes-badge {
+  background-color: var(--bg-card);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+}
+
+.detalhes-nota-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: var(--bg-card);
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  margin-bottom: 1.5rem;
+}
+
+.nota-valor {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.nota-votos {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.detalhes-sinopse {
+  margin-bottom: 1.75rem;
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+
+.detalhes-ficha {
+  display: grid;
+  gap: 0.75rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.25rem;
+}
+
+.ficha-item strong {
+  color: var(--text-secondary);
+  margin-right: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .detalhes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detalhes-poster {
+    max-width: 260px;
+    margin: 0 auto;
+  }
+}
